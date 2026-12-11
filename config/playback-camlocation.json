@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "useRemote": true,
+  "_comment": "CamLocation(전국CCTV지도) 영상 재생 원격설정(Android+iOS 공용, 2026-12-11 — CamLocation docs/its-live-hls.md '2026-12-11 단순화'). LTE·5G(종량제 망)에서 화면을 만지지 않으면 영상을 멈추는 시간(분). idlePauseNearbyMin = 주변 CCTV 6칸·리스트, idlePauseSingleMin = 한 대 보기·즐겨찾기·도로 여행. 1~60 정수가 아니면 앱이 기본값(5 / 15)을 쓴다. useRemote:false 면 전부 버리고 기본값으로 복귀. 와이파이에서는 멈추지 않는다. 앱은 시작 시 1회 받아 캐시하므로 반영은 다음 실행부터.",
+  "idlePauseNearbyMin": 5,
+  "idlePauseSingleMin": 15
+}
