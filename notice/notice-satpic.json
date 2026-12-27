@@ -1,7 +1,7 @@
 {
   "hasMessage": {
     "android": true,
-    "ios": false
+    "ios": true
   },
   "isBlocking": false,
   "imageUrl": "",
