@@ -9,7 +9,7 @@
   "iosUrl": "",
   "kr": {
     "title": "영상 지연 안내-디버그KR",
-    "message": "기상청 자료 중단으로 위성, 레이더 CCTV, 눈·비 CCTV 영상이 갱신되지 않고 있습니다. (12/26 밤부터)",
+    "message": "기상청 자료 중단으로 위성, 눈·비 CCTV 영상이 갱신되지 않고 있습니다. (12/26 밤부터)",
     "buttons": [
       {
         "text": "오늘 그만 보기",
@@ -25,7 +25,7 @@
   },
   "en": {
     "title": "Image Delay Notice",
-    "message": "Satellite, Radar CCTV and Snow/Rain CCTV images are not updating because data from the Korea Meteorological Administration has stopped. (Since the night of Dec 26)",
+    "message": "Satellite and Snow/Rain CCTV images are not updating because data from the Korea Meteorological Administration has stopped. (Since the night of Dec 26)",
     "buttons": [
       {
         "text": "Don't show today",
@@ -41,7 +41,7 @@
   },
   "jp": {
     "title": "映像遅延のお知らせ",
-    "message": "韓国気象庁のデータ提供が停止しているため、衛星、レーダーCCTV、雪・雨CCTVの映像が更新されていません。(12/26夜から)",
+    "message": "韓国気象庁のデータ提供が停止しているため、衛星、雪・雨CCTVの映像が更新されていません。(12/26夜から)",
     "buttons": [
       {
         "text": "今日は表示しない",
@@ -57,7 +57,7 @@
   },
   "tw": {
     "title": "影像延遲通知",
-    "message": "因韓國氣象廳資料中斷，衛星、雷達CCTV、雪雨CCTV影像目前無法更新。(自12/26晚間起)",
+    "message": "因韓國氣象廳資料中斷，衛星、雪雨CCTV影像目前無法更新。(自12/26晚間起)",
     "buttons": [
       {
         "text": "今天不顯示",
@@ -73,7 +73,7 @@
   },
   "cn": {
     "title": "影像延迟通知",
-    "message": "因韩国气象厅数据中断，卫星、雷达CCTV、雨雪CCTV影像目前无法更新。(自12/26晚间起)",
+    "message": "因韩国气象厅数据中断，卫星、雨雪CCTV影像目前无法更新。(自12/26晚间起)",
     "buttons": [
       {
         "text": "今天不显示",
@@ -89,7 +89,7 @@
   },
   "no": {
     "title": "Forsinkede bilder",
-    "message": "Bilder fra satellitt, radar-CCTV og snø/regn-CCTV oppdateres ikke fordi data fra det koreanske meteorologiske instituttet har stoppet. (Siden natt til 27.12.)",
+    "message": "Bilder fra satellitt og snø/regn-CCTV oppdateres ikke fordi data fra det koreanske meteorologiske instituttet har stoppet. (Siden natt til 27.12.)",
     "buttons": [
       {
         "text": "Ikke vis i dag",
@@ -105,7 +105,7 @@
   },
   "th": {
     "title": "แจ้งภาพล่าช้า",
-    "message": "ภาพดาวเทียม เรดาร์ CCTV และหิมะ/ฝน CCTV ไม่อัปเดต เนื่องจากข้อมูลจากกรมอุตุนิยมวิทยาเกาหลีหยุดให้บริการ (ตั้งแต่คืนวันที่ 26/12)",
+    "message": "ภาพดาวเทียมและหิมะ/ฝน CCTV ไม่อัปเดต เนื่องจากข้อมูลจากกรมอุตุนิยมวิทยาเกาหลีหยุดให้บริการ (ตั้งแต่คืนวันที่ 26/12)",
     "buttons": [
       {
         "text": "ไม่ต้องแสดงวันนี้",
@@ -121,7 +121,7 @@
   },
   "my": {
     "title": "Notis Kelewatan Imej",
-    "message": "Imej satelit, CCTV radar dan CCTV salji/hujan tidak dikemas kini kerana data daripada Pentadbiran Meteorologi Korea terhenti. (Sejak malam 26/12)",
+    "message": "Imej satelit dan CCTV salji/hujan tidak dikemas kini kerana data daripada Pentadbiran Meteorologi Korea terhenti. (Sejak malam 26/12)",
     "buttons": [
       {
         "text": "Jangan tunjuk hari ini",
@@ -137,7 +137,7 @@
   },
   "id": {
     "title": "Pemberitahuan Keterlambatan Gambar",
-    "message": "Gambar satelit, CCTV radar, dan CCTV salju/hujan tidak diperbarui karena data dari Badan Meteorologi Korea terhenti. (Sejak malam 26/12)",
+    "message": "Gambar satelit dan CCTV salju/hujan tidak diperbarui karena data dari Badan Meteorologi Korea terhenti. (Sejak malam 26/12)",
     "buttons": [
       {
         "text": "Jangan tampilkan hari ini",
@@ -153,7 +153,7 @@
   },
   "de": {
     "title": "Hinweis: Bilder verzögert",
-    "message": "Satelliten-, Radar-CCTV- und Schnee/Regen-CCTV-Bilder werden nicht aktualisiert, da die Daten des koreanischen Wetterdienstes ausgefallen sind. (Seit der Nacht vom 26.12.)",
+    "message": "Satelliten- und Schnee/Regen-CCTV-Bilder werden nicht aktualisiert, da die Daten des koreanischen Wetterdienstes ausgefallen sind. (Seit der Nacht vom 26.12.)",
     "buttons": [
       {
         "text": "Heute nicht mehr anzeigen",
