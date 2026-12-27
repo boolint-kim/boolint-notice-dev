@@ -9,7 +9,7 @@
   "iosUrl": "",
   "kr": {
     "title": "영상 지연 안내-디버그KR",
-    "message": "기상청 자료 중단으로 위성, 눈·비 CCTV 영상이 갱신되지 않고 있습니다. (12/26 밤부터)",
+    "message": "천리안위성 2A호 장애(안전모드, 우주 방사선 추정)로 12/26 23:42부터 위성 영상이 갱신되지 않고 있습니다.\n눈·비 CCTV 영상도 기상청 자료 중단으로 갱신되지 않고 있습니다.",
     "buttons": [
       {
         "text": "오늘 그만 보기",
@@ -25,7 +25,7 @@
   },
   "en": {
     "title": "Image Delay Notice",
-    "message": "Satellite and Snow/Rain CCTV images are not updating because data from the Korea Meteorological Administration has stopped. (Since the night of Dec 26)",
+    "message": "Satellite images have not been updating since 23:42 KST on Dec 26 due to a fault on the GK2A satellite (safe mode, cosmic radiation suspected).\nSnow/Rain CCTV images are also not updating because data from the Korea Meteorological Administration has stopped.",
     "buttons": [
       {
         "text": "Don't show today",
@@ -41,7 +41,7 @@
   },
   "jp": {
     "title": "映像遅延のお知らせ",
-    "message": "韓国気象庁のデータ提供が停止しているため、衛星、雪・雨CCTVの映像が更新されていません。(12/26夜から)",
+    "message": "韓国の気象衛星GK2Aの障害(セーフモード、宇宙放射線の影響と推定)により、12/26 23:42(韓国時間)から衛星映像が更新されていません。\n雪・雨CCTVの映像も、韓国気象庁のデータ提供停止により更新されていません。",
     "buttons": [
       {
         "text": "今日は表示しない",
@@ -57,7 +57,7 @@
   },
   "tw": {
     "title": "影像延遲通知",
-    "message": "因韓國氣象廳資料中斷，衛星、雪雨CCTV影像目前無法更新。(自12/26晚間起)",
+    "message": "因韓國氣象衛星GK2A發生故障(安全模式，推測為宇宙輻射所致)，衛星影像自12/26 23:42(韓國時間)起無法更新。\n雪雨CCTV影像也因韓國氣象廳資料中斷而無法更新。",
     "buttons": [
       {
         "text": "今天不顯示",
@@ -73,7 +73,7 @@
   },
   "cn": {
     "title": "影像延迟通知",
-    "message": "因韩国气象厅数据中断，卫星、雨雪CCTV影像目前无法更新。(自12/26晚间起)",
+    "message": "因韩国气象卫星GK2A发生故障(安全模式，推测为宇宙辐射所致)，卫星影像自12/26 23:42(韩国时间)起无法更新。\n雨雪CCTV影像也因韩国气象厅数据中断而无法更新。",
     "buttons": [
       {
         "text": "今天不显示",
@@ -89,7 +89,7 @@
   },
   "no": {
     "title": "Forsinkede bilder",
-    "message": "Bilder fra satellitt og snø/regn-CCTV oppdateres ikke fordi data fra det koreanske meteorologiske instituttet har stoppet. (Siden natt til 27.12.)",
+    "message": "Satellittbilder har ikke blitt oppdatert siden 26.12. kl. 23:42 (koreansk tid) på grunn av en feil på satellitten GK2A (sikkermodus, trolig kosmisk stråling).\nBilder fra snø/regn-CCTV oppdateres heller ikke fordi data fra det koreanske meteorologiske instituttet har stoppet.",
     "buttons": [
       {
         "text": "Ikke vis i dag",
@@ -105,7 +105,7 @@
   },
   "th": {
     "title": "แจ้งภาพล่าช้า",
-    "message": "ภาพดาวเทียมและหิมะ/ฝน CCTV ไม่อัปเดต เนื่องจากข้อมูลจากกรมอุตุนิยมวิทยาเกาหลีหยุดให้บริการ (ตั้งแต่คืนวันที่ 26/12)",
+    "message": "ภาพดาวเทียมไม่อัปเดตตั้งแต่วันที่ 26/12 เวลา 23:42 น. (เวลาเกาหลี) เนื่องจากดาวเทียม GK2A ขัดข้อง (เซฟโหมด คาดว่าเกิดจากรังสีคอสมิก)\nภาพหิมะ/ฝน CCTV ก็ไม่อัปเดตเช่นกัน เนื่องจากข้อมูลจากกรมอุตุนิยมวิทยาเกาหลีหยุดให้บริการ",
     "buttons": [
       {
         "text": "ไม่ต้องแสดงวันนี้",
@@ -121,7 +121,7 @@
   },
   "my": {
     "title": "Notis Kelewatan Imej",
-    "message": "Imej satelit dan CCTV salji/hujan tidak dikemas kini kerana data daripada Pentadbiran Meteorologi Korea terhenti. (Sejak malam 26/12)",
+    "message": "Imej satelit tidak dikemas kini sejak 26/12 23:42 (waktu Korea) kerana gangguan pada satelit GK2A (mod selamat, dipercayai akibat sinaran kosmik).\nImej CCTV salji/hujan juga tidak dikemas kini kerana data daripada Pentadbiran Meteorologi Korea terhenti.",
     "buttons": [
       {
         "text": "Jangan tunjuk hari ini",
@@ -137,7 +137,7 @@
   },
   "id": {
     "title": "Pemberitahuan Keterlambatan Gambar",
-    "message": "Gambar satelit dan CCTV salju/hujan tidak diperbarui karena data dari Badan Meteorologi Korea terhenti. (Sejak malam 26/12)",
+    "message": "Gambar satelit tidak diperbarui sejak 26/12 23:42 (waktu Korea) karena gangguan pada satelit GK2A (mode aman, diduga akibat radiasi kosmik).\nGambar CCTV salju/hujan juga tidak diperbarui karena data dari Badan Meteorologi Korea terhenti.",
     "buttons": [
       {
         "text": "Jangan tampilkan hari ini",
@@ -153,7 +153,7 @@
   },
   "de": {
     "title": "Hinweis: Bilder verzögert",
-    "message": "Satelliten- und Schnee/Regen-CCTV-Bilder werden nicht aktualisiert, da die Daten des koreanischen Wetterdienstes ausgefallen sind. (Seit der Nacht vom 26.12.)",
+    "message": "Satellitenbilder werden seit dem 26.12., 23:42 Uhr (koreanische Zeit) wegen einer Störung des Satelliten GK2A nicht aktualisiert (Sicherheitsmodus, vermutlich kosmische Strahlung).\nAuch die Schnee/Regen-CCTV-Bilder werden nicht aktualisiert, da die Daten des koreanischen Wetterdienstes ausgefallen sind.",
     "buttons": [
       {
         "text": "Heute nicht mehr anzeigen",
