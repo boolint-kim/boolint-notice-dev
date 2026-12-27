@@ -1,9 +1,9 @@
 {
   "hasMessage": {
-    "android": false,
+    "android": true,
     "ios": false
   },
-   "targetVersion": {
+  "targetVersion": {
     "android": "",
     "ios": ""
   },
@@ -12,93 +12,163 @@
   "androidUrl": "",
   "iosUrl": "",
   "kr": {
-    "title": "이용안내2-디버그CAM",
-    "message": "공공 데이터 API 서비스가 복구 중입니다.\n* 날씨예보 기능 이용이 원활하지 않습니다",
+    "title": "레이더 영상 지연 안내-디버그CAM",
+    "message": "기상청 자료 중단으로 비·눈 레이더 영상이 갱신되지 않고 있습니다. (12/26 밤부터)\nCCTV 영상과 적설·도로 노면 정보는 정상입니다.",
     "buttons": [
-      { "text": "더이상 보지 않기", "action": "hide_forever", "isPrimary": false },
-      { "text": "오늘 그만 보기", "action": "hide_today", "isPrimary": false },
-      { "text": "확인", "action": "dismiss", "isPrimary": true }
+      {
+        "text": "오늘 그만 보기",
+        "action": "hide_today",
+        "isPrimary": false
+      },
+      {
+        "text": "확인",
+        "action": "dismiss",
+        "isPrimary": true
+      }
     ]
   },
   "en": {
-    "title": "Service Notice",
-    "message": "Public data API service is being restored.\n* Weather forecast feature may not work properly",
+    "title": "Radar Delay Notice",
+    "message": "Rain and snow radar images are not updating because data from the Korea Meteorological Administration has stopped. (Since the night of Dec 26)\nCCTV video, snow depth and road surface information are working normally.",
     "buttons": [
-      { "text": "Don't show again", "action": "hide_forever", "isPrimary": false },
-      { "text": "Don't show today", "action": "hide_today", "isPrimary": false },
-      { "text": "OK", "action": "dismiss", "isPrimary": true }
+      {
+        "text": "Don't show today",
+        "action": "hide_today",
+        "isPrimary": false
+      },
+      {
+        "text": "OK",
+        "action": "dismiss",
+        "isPrimary": true
+      }
     ]
   },
   "jp": {
-    "title": "ご利用案内",
-    "message": "公共データAPIサービスを復旧中です。\n* 天気予報機能がスムーズに動作しない場合があります",
+    "title": "レーダー映像遅延のお知らせ",
+    "message": "韓国気象庁のデータ提供が停止しているため、雨・雪レーダーの映像が更新されていません。(12/26夜から)\nCCTV映像と積雪・路面情報は正常です。",
     "buttons": [
-      { "text": "今後表示しない", "action": "hide_forever", "isPrimary": false },
-      { "text": "今日は表示しない", "action": "hide_today", "isPrimary": false },
-      { "text": "確認", "action": "dismiss", "isPrimary": true }
+      {
+        "text": "今日は表示しない",
+        "action": "hide_today",
+        "isPrimary": false
+      },
+      {
+        "text": "確認",
+        "action": "dismiss",
+        "isPrimary": true
+      }
     ]
   },
   "tw": {
-    "title": "使用須知",
-    "message": "公共數據API服務正在恢復中。\n* 天氣預報功能可能無法正常使用",
+    "title": "雷達影像延遲通知",
+    "message": "因韓國氣象廳資料中斷，雨雪雷達影像目前無法更新。(自12/26晚間起)\nCCTV影像及積雪、路面資訊正常。",
     "buttons": [
-      { "text": "不再顯示", "action": "hide_forever", "isPrimary": false },
-      { "text": "今天不顯示", "action": "hide_today", "isPrimary": false },
-      { "text": "確認", "action": "dismiss", "isPrimary": true }
+      {
+        "text": "今天不顯示",
+        "action": "hide_today",
+        "isPrimary": false
+      },
+      {
+        "text": "確認",
+        "action": "dismiss",
+        "isPrimary": true
+      }
     ]
   },
   "cn": {
-    "title": "使用须知",
-    "message": "公共数据API服务正在恢复中。\n* 天气预报功能可能无法正常使用",
+    "title": "雷达影像延迟通知",
+    "message": "因韩国气象厅数据中断，雨雪雷达影像目前无法更新。(自12/26晚间起)\nCCTV影像及积雪、路面信息正常。",
     "buttons": [
-      { "text": "不再显示", "action": "hide_forever", "isPrimary": false },
-      { "text": "今天不显示", "action": "hide_today", "isPrimary": false },
-      { "text": "确认", "action": "dismiss", "isPrimary": true }
+      {
+        "text": "今天不显示",
+        "action": "hide_today",
+        "isPrimary": false
+      },
+      {
+        "text": "确认",
+        "action": "dismiss",
+        "isPrimary": true
+      }
     ]
   },
   "no": {
-    "title": "Tjenestemelding",
-    "message": "Offentlig data API-tjeneste gjenopprettes.\n* Værmelding kan ikke fungere ordentlig",
+    "title": "Forsinkede radarbilder",
+    "message": "Radarbilder for regn og snø oppdateres ikke fordi data fra det koreanske meteorologiske instituttet har stoppet. (Siden natt til 27.12.)\nCCTV-video, snødybde og veibaneinformasjon fungerer som normalt.",
     "buttons": [
-      { "text": "Ikke vis igjen", "action": "hide_forever", "isPrimary": false },
-      { "text": "Ikke vis i dag", "action": "hide_today", "isPrimary": false },
-      { "text": "OK", "action": "dismiss", "isPrimary": true }
+      {
+        "text": "Ikke vis i dag",
+        "action": "hide_today",
+        "isPrimary": false
+      },
+      {
+        "text": "OK",
+        "action": "dismiss",
+        "isPrimary": true
+      }
     ]
   },
   "th": {
-    "title": "ประกาศการใช้งาน",
-    "message": "กำลังกู้คืนบริการ API ข้อมูลสาธารณะ\n* ฟีเจอร์พยากรณ์อากาศอาจไม่ทำงานอย่างราบรื่น",
+    "title": "แจ้งภาพเรดาร์ล่าช้า",
+    "message": "ภาพเรดาร์ฝนและหิมะไม่อัปเดต เนื่องจากข้อมูลจากกรมอุตุนิยมวิทยาเกาหลีหยุดให้บริการ (ตั้งแต่คืนวันที่ 26/12)\nภาพ CCTV ข้อมูลหิมะสะสม และสภาพผิวถนนใช้งานได้ตามปกติ",
     "buttons": [
-      { "text": "ไม่ต้องแสดงอีก", "action": "hide_forever", "isPrimary": false },
-      { "text": "ไม่ต้องแสดงวันนี้", "action": "hide_today", "isPrimary": false },
-      { "text": "ตกลง", "action": "dismiss", "isPrimary": true }
+      {
+        "text": "ไม่ต้องแสดงวันนี้",
+        "action": "hide_today",
+        "isPrimary": false
+      },
+      {
+        "text": "ตกลง",
+        "action": "dismiss",
+        "isPrimary": true
+      }
     ]
   },
   "my": {
-    "title": "Notis Perkhidmatan",
-    "message": "Perkhidmatan API data awam sedang dipulihkan.\n* Ciri ramalan cuaca mungkin tidak berfungsi dengan baik",
+    "title": "Notis Kelewatan Radar",
+    "message": "Imej radar hujan dan salji tidak dikemas kini kerana data daripada Pentadbiran Meteorologi Korea terhenti. (Sejak malam 26/12)\nVideo CCTV, maklumat salji terkumpul dan permukaan jalan berfungsi seperti biasa.",
     "buttons": [
-      { "text": "Jangan tunjuk lagi", "action": "hide_forever", "isPrimary": false },
-      { "text": "Jangan tunjuk hari ini", "action": "hide_today", "isPrimary": false },
-      { "text": "OK", "action": "dismiss", "isPrimary": true }
+      {
+        "text": "Jangan tunjuk hari ini",
+        "action": "hide_today",
+        "isPrimary": false
+      },
+      {
+        "text": "OK",
+        "action": "dismiss",
+        "isPrimary": true
+      }
     ]
   },
   "id": {
-    "title": "Pemberitahuan Layanan",
-    "message": "Layanan API data publik sedang dipulihkan.\n* Fitur prakiraan cuaca mungkin tidak berfungsi dengan baik",
+    "title": "Pemberitahuan Keterlambatan Radar",
+    "message": "Gambar radar hujan dan salju tidak diperbarui karena data dari Badan Meteorologi Korea terhenti. (Sejak malam 26/12)\nVideo CCTV, informasi ketebalan salju, dan permukaan jalan berfungsi normal.",
     "buttons": [
-      { "text": "Jangan tampilkan lagi", "action": "hide_forever", "isPrimary": false },
-      { "text": "Jangan tampilkan hari ini", "action": "hide_today", "isPrimary": false },
-      { "text": "OK", "action": "dismiss", "isPrimary": true }
+      {
+        "text": "Jangan tampilkan hari ini",
+        "action": "hide_today",
+        "isPrimary": false
+      },
+      {
+        "text": "OK",
+        "action": "dismiss",
+        "isPrimary": true
+      }
     ]
   },
   "de": {
-    "title": "Servicehinweis",
-    "message": "Der öffentliche Daten-API-Dienst wird wiederhergestellt.\n* Die Wettervorhersagefunktion funktioniert möglicherweise nicht ordnungsgemäß",
+    "title": "Hinweis: Radarbilder verzögert",
+    "message": "Regen- und Schneeradarbilder werden nicht aktualisiert, da die Daten des koreanischen Wetterdienstes ausgefallen sind. (Seit der Nacht vom 26.12.)\nCCTV-Videos, Schneehöhen und Straßenzustand funktionieren normal.",
     "buttons": [
-      { "text": "Nicht mehr anzeigen", "action": "hide_forever", "isPrimary": false },
-      { "text": "Heute nicht mehr anzeigen", "action": "hide_today", "isPrimary": false },
-      { "text": "OK", "action": "dismiss", "isPrimary": true }
+      {
+        "text": "Heute nicht mehr anzeigen",
+        "action": "hide_today",
+        "isPrimary": false
+      },
+      {
+        "text": "OK",
+        "action": "dismiss",
+        "isPrimary": true
+      }
     ]
   }
 }
