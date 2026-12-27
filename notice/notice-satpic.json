@@ -9,7 +9,7 @@
   "iosUrl": "",
   "kr": {
     "title": "영상 지연 안내-디버그KR",
-    "message": "기상위성 천리안 2A호의 장애(안전모드, 우주 방사선 추정)로 위성 영상이 중단되었습니다. (12/26 23:42부터)\n눈·비 CCTV 영상도 기상청 자료 중단으로 지연되고 있습니다.",
+    "message": "기상위성 천리안 2A호의 장애(안전모드, 우주 방사선 추정)로 한국·동아시아 위성 영상을 히마와리 9호(일본 기상청) 영상으로 대체해 보여 드립니다. (12/26 23:42부터)\n지구·컬러적외·황사 영상은 중단되어 있습니다.\n눈·비 CCTV 영상도 기상청 자료 중단으로 지연되고 있습니다.",
     "buttons": [
       {
         "text": "오늘 그만 보기",
@@ -25,7 +25,7 @@
   },
   "en": {
     "title": "Image Delay Notice",
-    "message": "Satellite images have stopped due to a fault on the weather satellite GK2A (safe mode, space radiation suspected). (Since 23:42 KST, Dec 26)\nSnow/Rain CCTV images are also delayed because data from the Korea Meteorological Administration has stopped.",
+    "message": "Due to a fault on the weather satellite GK2A (safe mode, space radiation suspected), Korea and East Asia satellite images are being replaced with Himawari-9 images from the Japan Meteorological Agency. (Since 23:42 KST, Dec 26)\nFull-disk, color infrared and Asian dust images remain stopped.\nSnow/Rain CCTV images are also delayed because data from the Korea Meteorological Administration has stopped.",
     "buttons": [
       {
         "text": "Don't show today",
@@ -41,7 +41,7 @@
   },
   "jp": {
     "title": "映像遅延のお知らせ",
-    "message": "気象衛星GK2Aの障害(セーフモード、宇宙放射線の影響と推定)により、衛星映像が停止しています。(韓国時間12/26 23:42から)\n雪・雨CCTVの映像も、韓国気象庁のデータ提供停止により遅延しています。",
+    "message": "気象衛星GK2Aの障害(セーフモード、宇宙放射線の影響と推定)により、韓国・東アジアの衛星映像をひまわり9号(日本の気象庁)の映像で代替して表示しています。(韓国時間12/26 23:42から)\n全球・カラー赤外・黄砂の映像は停止しています。\n雪・雨CCTVの映像も、韓国気象庁のデータ提供停止により遅延しています。",
     "buttons": [
       {
         "text": "今日は表示しない",
@@ -57,7 +57,7 @@
   },
   "tw": {
     "title": "影像延遲通知",
-    "message": "因氣象衛星GK2A發生故障(安全模式，推測為宇宙輻射所致)，衛星影像已中斷。(自韓國時間12/26 23:42起)\n雪雨CCTV影像也因韓國氣象廳資料中斷而延遲。",
+    "message": "因氣象衛星GK2A發生故障(安全模式，推測為宇宙輻射所致)，韓國與東亞衛星影像改以向日葵9號(日本氣象廳)影像替代顯示。(自韓國時間12/26 23:42起)\n全球、彩色紅外線與沙塵影像仍中斷。\n雪雨CCTV影像也因韓國氣象廳資料中斷而延遲。",
     "buttons": [
       {
         "text": "今天不顯示",
@@ -73,7 +73,7 @@
   },
   "cn": {
     "title": "影像延迟通知",
-    "message": "因气象卫星GK2A发生故障(安全模式，推测为宇宙辐射所致)，卫星影像已中断。(自韩国时间12/26 23:42起)\n雨雪CCTV影像也因韩国气象厅数据中断而延迟。",
+    "message": "因气象卫星GK2A发生故障(安全模式，推测为宇宙辐射所致)，韩国和东亚卫星影像改用向日葵9号(日本气象厅)影像替代显示。(自韩国时间12/26 23:42起)\n全球、彩色红外和沙尘影像仍中断。\n雨雪CCTV影像也因韩国气象厅数据中断而延迟。",
     "buttons": [
       {
         "text": "今天不显示",
@@ -89,7 +89,7 @@
   },
   "no": {
     "title": "Forsinkede bilder",
-    "message": "Satellittbildene har stoppet på grunn av en feil på værsatellitten GK2A (sikkermodus, trolig kosmisk stråling). (Siden 26.12. kl. 23:42 koreansk tid)\nBilder fra snø/regn-CCTV er også forsinket fordi data fra det koreanske meteorologiske instituttet har stoppet.",
+    "message": "På grunn av en feil på værsatellitten GK2A (sikkermodus, trolig kosmisk stråling) vises satellittbildene for Korea og Øst-Asia nå med bilder fra Himawari-9 (Japans meteorologiske institutt). (Siden 26.12. kl. 23:42 koreansk tid)\nBilder av hele jordskiven, farget infrarødt og gul sand er fortsatt stoppet.\nBilder fra snø/regn-CCTV er også forsinket fordi data fra det koreanske meteorologiske instituttet har stoppet.",
     "buttons": [
       {
         "text": "Ikke vis i dag",
@@ -105,7 +105,7 @@
   },
   "th": {
     "title": "แจ้งภาพล่าช้า",
-    "message": "ภาพดาวเทียมหยุดให้บริการ เนื่องจากดาวเทียมอุตุนิยมวิทยา GK2A ขัดข้อง (เซฟโหมด คาดว่าเกิดจากรังสีคอสมิก) (ตั้งแต่ 26/12 เวลา 23:42 น. ตามเวลาเกาหลี)\nภาพหิมะ/ฝน CCTV ก็ล่าช้าเช่นกัน เนื่องจากข้อมูลจากกรมอุตุนิยมวิทยาเกาหลีหยุดให้บริการ",
+    "message": "เนื่องจากดาวเทียมอุตุนิยมวิทยา GK2A ขัดข้อง (เซฟโหมด คาดว่าเกิดจากรังสีคอสมิก) ภาพดาวเทียมเกาหลีและเอเชียตะวันออกจึงแสดงด้วยภาพจากดาวเทียมฮิมาวาริ 9 (กรมอุตุนิยมวิทยาญี่ปุ่น) แทน (ตั้งแต่ 26/12 เวลา 23:42 น. ตามเวลาเกาหลี)\nภาพทั้งโลก ภาพอินฟราเรดสี และภาพฝุ่นเหลืองยังหยุดให้บริการ\nภาพหิมะ/ฝน CCTV ก็ล่าช้าเช่นกัน เนื่องจากข้อมูลจากกรมอุตุนิยมวิทยาเกาหลีหยุดให้บริการ",
     "buttons": [
       {
         "text": "ไม่ต้องแสดงวันนี้",
@@ -121,7 +121,7 @@
   },
   "my": {
     "title": "Notis Kelewatan Imej",
-    "message": "Imej satelit terhenti kerana gangguan pada satelit cuaca GK2A (mod selamat, dipercayai akibat sinaran kosmik). (Sejak 26/12 23:42 waktu Korea)\nImej CCTV salji/hujan juga lewat kerana data daripada Pentadbiran Meteorologi Korea terhenti.",
+    "message": "Disebabkan gangguan pada satelit cuaca GK2A (mod selamat, dipercayai akibat sinaran kosmik), imej satelit Korea dan Asia Timur kini digantikan dengan imej Himawari-9 (Agensi Meteorologi Jepun). (Sejak 26/12 23:42 waktu Korea)\nImej seluruh bumi, inframerah berwarna dan debu kuning masih terhenti.\nImej CCTV salji/hujan juga lewat kerana data daripada Pentadbiran Meteorologi Korea terhenti.",
     "buttons": [
       {
         "text": "Jangan tunjuk hari ini",
@@ -137,7 +137,7 @@
   },
   "id": {
     "title": "Pemberitahuan Keterlambatan Gambar",
-    "message": "Gambar satelit terhenti karena gangguan pada satelit cuaca GK2A (mode aman, diduga akibat radiasi kosmik). (Sejak 26/12 23:42 waktu Korea)\nGambar CCTV salju/hujan juga terlambat karena data dari Badan Meteorologi Korea terhenti.",
+    "message": "Karena gangguan pada satelit cuaca GK2A (mode aman, diduga akibat radiasi kosmik), gambar satelit Korea dan Asia Timur kini digantikan dengan gambar Himawari-9 (Badan Meteorologi Jepang). (Sejak 26/12 23:42 waktu Korea)\nGambar seluruh bumi, inframerah berwarna, dan debu kuning masih terhenti.\nGambar CCTV salju/hujan juga terlambat karena data dari Badan Meteorologi Korea terhenti.",
     "buttons": [
       {
         "text": "Jangan tampilkan hari ini",
@@ -153,7 +153,7 @@
   },
   "de": {
     "title": "Hinweis: Bilder verzögert",
-    "message": "Satellitenbilder sind wegen einer Störung des Wettersatelliten GK2A ausgefallen (Sicherheitsmodus, vermutlich kosmische Strahlung). (Seit 26.12., 23:42 Uhr koreanischer Zeit)\nAuch die Schnee/Regen-CCTV-Bilder sind verzögert, da die Daten des koreanischen Wetterdienstes ausgefallen sind.",
+    "message": "Wegen einer Störung des Wettersatelliten GK2A (Sicherheitsmodus, vermutlich kosmische Strahlung) werden die Satellitenbilder für Korea und Ostasien derzeit durch Bilder von Himawari-9 (Japanischer Wetterdienst) ersetzt. (Seit 26.12., 23:42 Uhr koreanischer Zeit)\nBilder der gesamten Erdscheibe, Farb-Infrarot- und Gelbstaub-Bilder sind weiterhin ausgefallen.\nAuch die Schnee/Regen-CCTV-Bilder sind verzögert, da die Daten des koreanischen Wetterdienstes ausgefallen sind.",
     "buttons": [
       {
         "text": "Heute nicht mehr anzeigen",
